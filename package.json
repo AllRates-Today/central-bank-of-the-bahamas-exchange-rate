@@ -1,0 +1,75 @@
+{
+  "name": "central-bank-of-the-bahamas-exchange-rate",
+  "version": "1.3.32",
+  "description": "Official Central Bank of The Bahamas (Bahamas) daily exchange rates — 3 currencies vs BSD, current table, archive from 2026. Zero-dependency Node.js/TypeScript client.",
+  "keywords": [
+    "cbob",
+    "central-bank-of-the-bahamas",
+    "central",
+    "bank",
+    "bahamas",
+    "exchange-rate",
+    "exchange-rates",
+    "exchange-rate-api",
+    "exchangerate",
+    "exchange rate",
+    "exchange rates",
+    "bsd-exchange-rate",
+    "currency",
+    "forex",
+    "fx",
+    "bsd",
+    "currency-api",
+    "currency-exchange-rates",
+    "forex-api",
+    "currency-conversion",
+    "currency-exchange",
+    "currency-rates",
+    "central-bank",
+    "official-rates",
+    "api",
+    "typescript",
+    "money",
+    "convert",
+    "conversion",
+    "exchange",
+    "rate",
+    "accounting",
+    "utilities",
+    "number",
+    "cart",
+    "ecommerce"
+  ],
+  "homepage": "https://allratestoday.com/central-bank-rates-api/cbob/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AllRates-Today/central-bank-of-the-bahamas-exchange-rate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AllRates-Today/central-bank-of-the-bahamas-exchange-rate/issues"
+  },
+  "license": "MIT",
+  "author": "AllRatesToday <hello@allratestoday.com> (https://allratestoday.com)",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
