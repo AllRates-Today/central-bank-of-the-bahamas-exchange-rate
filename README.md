@@ -32,14 +32,14 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | BSD | buy | 1.0695 |
-| EUR | BSD | sell | 1.0748 |
-| GBP | BSD | buy | 1.2783 |
-| GBP | BSD | sell | 1.2847 |
+| EUR | BSD | buy | 1.0671 |
+| EUR | BSD | sell | 1.0724 |
+| GBP | BSD | buy | 1.2745 |
+| GBP | BSD | sell | 1.2809 |
 | USD | BSD | buy | 1 |
 | USD | BSD | sell | 1 |
 
