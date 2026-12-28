@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-25 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-28 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
