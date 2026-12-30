@@ -32,14 +32,14 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Central Bank of The Bahamas — 6 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | BSD | buy | 1.0643 |
-| EUR | BSD | sell | 1.0696 |
-| GBP | BSD | buy | 1.2748 |
-| GBP | BSD | sell | 1.2812 |
+| EUR | BSD | buy | 1.0609 |
+| EUR | BSD | sell | 1.0662 |
+| GBP | BSD | buy | 1.2718 |
+| GBP | BSD | sell | 1.2782 |
 | USD | BSD | buy | 1 |
 | USD | BSD | sell | 1 |
 
